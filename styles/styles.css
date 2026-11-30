@@ -645,3 +645,28 @@ section {
     object-fit: contain;
     border-radius: 50%;
 }
+
+
+/* LOGOS DE REDES Y CONTACTO */
+
+.contacto-logo {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    background-color: #ffffff;
+    border-radius: 18px;
+    transition: transform 0.3s ease;
+}
+
+.contacto-logo:hover {
+    transform: scale(1.12);
+}
+
+.contacto-logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}

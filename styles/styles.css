@@ -589,6 +589,7 @@ section {
 }
 
 
+
 /* =====================================
    FONDOS DE LAS PAGINAS - SARAMBI MOTOS
 ===================================== */
@@ -627,6 +628,11 @@ section {
     background-image: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.65)), url("../img/descarga\ \(5\).jpg");
 }
 
+
+/* =====================================
+   LOGO SARAMBI MOTOS
+===================================== */
+
 .logo-sarambi {
     display: inline-flex;
     align-items: center;
@@ -647,7 +653,9 @@ section {
 }
 
 
-/* LOGOS DE REDES Y CONTACTO */
+/* =====================================
+   LOGOS DE REDES Y CONTACTO
+===================================== */
 
 .contacto-logo {
     width: 75px;
@@ -669,4 +677,128 @@ section {
     width: 48px;
     height: 48px;
     object-fit: contain;
+}
+
+
+/* =====================================
+   ICONOS MINIMALISTAS
+===================================== */
+
+.contacto-icono.minimal-icono {
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #171717;
+    border: 1px solid #F5C400;
+    border-radius: 14px;
+    transition: all 0.3s ease;
+}
+
+.contacto-icono.minimal-icono svg {
+    width: 32px;
+    height: 32px;
+    fill: none;
+    stroke: #F5C400;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: transform 0.3s ease;
+}
+
+.contacto-icono.minimal-icono:hover {
+    background-color: #F5C400;
+    transform: translateY(-4px);
+}
+
+.contacto-icono.minimal-icono:hover svg {
+    stroke: #171717;
+    transform: scale(1.08);
+}
+
+
+/* =====================================
+   TARJETAS DE CONTACTO
+===================================== */
+
+.contacto-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+
+/* =====================================
+   UBICACIÓN DEBAJO DE LAS TARJETAS
+===================================== */
+
+.contacto-mapa {
+    display: block;
+    width: 100%;
+    margin: 60px 0 40px;
+}
+
+.contacto-mapa-titulo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.mapa-contenedor {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.mapa-contenedor iframe {
+    display: block;
+    width: 100%;
+    height: 400px;
+}
+
+.mapa-enlace {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+
+/* =====================================
+   DISEÑO RESPONSIVE
+===================================== */
+
+@media (max-width: 650px) {
+
+    .contacto-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mapa-contenedor iframe {
+        height: 320px;
+    }
+
+}
+
+/* AJUSTE DEL LOGO DE GOOGLE MAPS */
+
+.mapa-enlace {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: auto;
+}
+
+.mapa-enlace img {
+    display: block !important;
+    width: 24px !important;
+    height: 24px !important;
+    max-width: 24px !important;
+    max-height: 24px !important;
+    object-fit: contain;
+    flex-shrink: 0;
 }

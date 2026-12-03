@@ -1,4 +1,7 @@
-
+# Sistema operativo y editor
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Registros temporales
+*.log
